@@ -1,0 +1,10 @@
+.head3{
+    color: bisque;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+h1,#head2,.head3{
+    background-color: black;
+    border: 5px solid gray;
+}
